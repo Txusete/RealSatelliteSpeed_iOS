@@ -13,9 +13,11 @@ class Config: NSObject
 {
     @objc static let sharedInstance = Config()
     
-    //3e671ce086f2e40b6c5173a69dad09ab  iphone7
+    //3e671ce086f2e40b6c5173a69dad09ab iphone7
     //94fe6e0a5d7234dbf5ad3e9a756d037a iphone4s
-    static let GoogleAddsTestDevice = "3e671ce086f2e40b6c5173a69dad09ab"
+    //d60483e2da5a6dd1e98c1c4125c43fbd ipad2
+    //92a03ffa24df9aab0ea8eb7412692c71 iphone10
+    static let GoogleAddsTestDevice = ["d60483e2da5a6dd1e98c1c4125c43fbd","94fe6e0a5d7234dbf5ad3e9a756d037a","94fe6e0a5d7234dbf5ad3e9a756d037a","92a03ffa24df9aab0ea8eb7412692c71"]
 
     /// The application is running in demo Mode?  For now we dont save the state on the config file...Its just to inform the rest of the modules of the application if needed
     @objc var demoMode = true

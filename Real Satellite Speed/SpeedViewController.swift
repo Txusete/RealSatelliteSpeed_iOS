@@ -138,7 +138,7 @@ class SpeedViewController: UIViewController
                                             accuracy: CGFloat(currentLocation.horizontalAccuracy))
         }
         
-        request.testDevices = [Config.GoogleAddsTestDevice,kGADSimulatorID]
+        GADMobileAds.sharedInstance().requestConfiguration.testDeviceIdentifiers = Config.GoogleAddsTestDevice
         GoogleBannerView.adUnitID = "ca-app-pub-2234749939542398/1411155468"
         GoogleBannerView.rootViewController = self
         GoogleBannerView.load(request)
