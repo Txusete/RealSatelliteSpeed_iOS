@@ -1,45 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14490.70" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
-    <device id="retina4_7" orientation="portrait">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+    <device id="retina6_12" orientation="portrait">
         <adaptation id="fullscreen"/>
     </device>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14490.49"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
         <scene sceneID="EHf-IW-A2E">
             <objects>
                 <viewController id="01J-lp-oVM" sceneMemberID="viewController">
-                    <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="Llm-lL-Icb"/>
-                        <viewControllerLayoutGuide type="bottom" id="xb3-aO-Qok"/>
-                    </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="Ze5-6b-2t3">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Nena Wapi Software Corp. (TM)" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9Rv-Ud-bJ4">
-                                <rect key="frame" x="20" y="629" width="218" height="18"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="15"/>
-                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleAspectFill" image="LaunchBackground" translatesAutoresizingMaskIntoConstraints="NO" id="bg01">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <label userInteractionEnabled="NO" opaque="NO" text="Real Satellite Speed" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="lb01">
+                                <rect key="frame" x="32" y="494" width="329" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="26" weight="semibold"/>
+                                <color key="textColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Real Satellite Speed v 1.0.8.1" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hmE-5G-E56">
-                                <rect key="frame" x="20" y="595" width="236" height="24"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
-                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <label userInteractionEnabled="NO" opaque="NO" text="v 1.0.8.1" textAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="lb02">
+                                <rect key="frame" x="32" y="534" width="329" height="22"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                <color key="textColor" white="1" alpha="0.6" colorSpace="calibratedWhite"/>
                                 <nil key="highlightedColor"/>
                             </label>
                         </subviews>
-                        <color key="backgroundColor" red="0.0" green="0.25098040700000002" blue="0.50196081400000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <color key="backgroundColor" red="0.04" green="0.09" blue="0.22" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
-                            <constraint firstItem="9Rv-Ud-bJ4" firstAttribute="top" secondItem="hmE-5G-E56" secondAttribute="bottom" constant="10" id="59t-KV-49t"/>
-                            <constraint firstItem="hmE-5G-E56" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leadingMargin" constant="4" id="7Iw-3b-7Bv"/>
-                            <constraint firstItem="xb3-aO-Qok" firstAttribute="top" secondItem="9Rv-Ud-bJ4" secondAttribute="bottom" constant="20" id="LXP-ce-omS"/>
-                            <constraint firstItem="9Rv-Ud-bJ4" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leadingMargin" constant="4" id="sgT-Dp-iPM"/>
+                            <constraint firstItem="bg01" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="c01"/>
+                            <constraint firstItem="bg01" firstAttribute="bottom" secondItem="Ze5-6b-2t3" secondAttribute="bottom" id="c02"/>
+                            <constraint firstItem="bg01" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="c03"/>
+                            <constraint firstItem="bg01" firstAttribute="trailing" secondItem="Ze5-6b-2t3" secondAttribute="trailing" id="c04"/>
+                            <constraint firstItem="lb01" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" constant="494" id="c09"/>
+                            <constraint firstItem="lb01" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="c10"/>
+                            <constraint firstItem="lb01" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" constant="32" id="c11"/>
+                            <constraint firstItem="Ze5-6b-2t3" firstAttribute="trailing" secondItem="lb01" secondAttribute="trailing" constant="32" id="c12"/>
+                            <constraint firstItem="lb02" firstAttribute="top" secondItem="lb01" secondAttribute="bottom" constant="6" id="c13"/>
+                            <constraint firstItem="lb02" firstAttribute="centerX" secondItem="Ze5-6b-2t3" secondAttribute="centerX" id="c14"/>
+                            <constraint firstItem="lb02" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" constant="32" id="c15"/>
+                            <constraint firstItem="Ze5-6b-2t3" firstAttribute="trailing" secondItem="lb02" secondAttribute="trailing" constant="32" id="c16"/>
                         </constraints>
                     </view>
                 </viewController>
@@ -48,4 +55,7 @@
             <point key="canvasLocation" x="53" y="375"/>
         </scene>
     </scenes>
+    <resources>
+        <image name="LaunchBackground" width="1242" height="2688"/>
+    </resources>
 </document>

@@ -18,7 +18,7 @@ class Config {
     // d60483e2da5a6dd1e98c1c4125c43fbd ipad2
     // 92a03ffa24df9aab0ea8eb7412692c71 iphone10
     static let GoogleAddsTestDevice = [
-        "d4070fbcbe5c9530da17c6983572bb0e"
+        "77ee07e9cbcd0381d0dc8b37e71f4a35"
     ]
 
     private enum Keys {
@@ -28,7 +28,7 @@ class Config {
     }
 
     /// The application is running in demo Mode?
-    var productionMode = false
+    var productionMode = true
 
     /// Unit selected on the segmented control: 0 = km/h, 1 = miles/h, 2 = m/s
     var unitSelected: Int {
