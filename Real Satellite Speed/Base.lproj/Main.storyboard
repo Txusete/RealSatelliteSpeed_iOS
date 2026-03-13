@@ -13,79 +13,24 @@
             <objects>
                 <viewController id="Deg-y7-ZWy" customClass="AlarmViewController" customModule="Real_Satellite_Speed" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="NGH-8P-wYY"/>
-                        <viewControllerLayoutGuide type="bottom" id="RCX-oE-0rs"/>
                     </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="Cy6-6h-qw8">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="2Ce-xW-gGz">
-                                <rect key="frame" x="157" y="46.5" width="63" height="28"/>
-                                <connections>
-                                    <action selector="alarmSwitchValueChangedWithSender:" destination="Deg-y7-ZWy" eventType="valueChanged" id="0NF-lW-Phk"/>
-                                </connections>
-                            </switch>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Enable Alarm" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VKU-r3-jy1">
-                                <rect key="frame" x="16" y="50" width="101" height="21"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Max Real Speed" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aXZ-EC-Epd">
-                                <rect key="frame" x="16" y="109" width="122" height="21"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <stepper opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="1" minimumValue="1" maximumValue="220" translatesAutoresizingMaskIntoConstraints="NO" id="hz5-CY-zAq">
-                                <rect key="frame" x="265" y="103.5" width="94" height="32"/>
-                                <connections>
-                                    <action selector="stepperValueChangedWithSender:" destination="Deg-y7-ZWy" eventType="valueChanged" id="1ap-fc-YG7"/>
-                                </connections>
-                            </stepper>
-                            <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="125" borderStyle="roundedRect" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="1ci-gj-bTj">
-                                <rect key="frame" x="205" y="102.5" width="50" height="34"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="50" id="yQw-ZZ-Eu3"/>
-                                </constraints>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <textInputTraits key="textInputTraits" keyboardType="numberPad" enablesReturnKeyAutomatically="YES"/>
-                            </textField>
                         </subviews>
                         <color key="backgroundColor" red="0.0" green="0.25098040700000002" blue="0.50196081400000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <gestureRecognizers/>
                         <constraints>
-                            <constraint firstItem="VKU-r3-jy1" firstAttribute="leading" secondItem="Cy6-6h-qw8" secondAttribute="leadingMargin" id="0z2-sj-Wr0"/>
-                            <constraint firstItem="hz5-CY-zAq" firstAttribute="centerY" secondItem="aXZ-EC-Epd" secondAttribute="centerY" id="64y-kB-imv"/>
-                            <constraint firstItem="1ci-gj-bTj" firstAttribute="centerY" secondItem="aXZ-EC-Epd" secondAttribute="centerY" id="PKH-e2-9sy"/>
-                            <constraint firstItem="hz5-CY-zAq" firstAttribute="leading" secondItem="1ci-gj-bTj" secondAttribute="trailing" constant="10" id="QfZ-wQ-7mK"/>
-                            <constraint firstItem="VKU-r3-jy1" firstAttribute="top" secondItem="NGH-8P-wYY" secondAttribute="bottom" constant="30" id="YhJ-8Q-eua"/>
-                            <constraint firstItem="hz5-CY-zAq" firstAttribute="trailing" secondItem="Cy6-6h-qw8" secondAttribute="trailingMargin" id="d8Y-IK-mvF"/>
-                            <constraint firstItem="aXZ-EC-Epd" firstAttribute="leading" secondItem="Cy6-6h-qw8" secondAttribute="leadingMargin" id="fHJ-ca-6nA"/>
-                            <constraint firstItem="2Ce-xW-gGz" firstAttribute="centerY" secondItem="VKU-r3-jy1" secondAttribute="centerY" id="gH9-DC-Z5d"/>
-                            <constraint firstItem="aXZ-EC-Epd" firstAttribute="top" secondItem="VKU-r3-jy1" secondAttribute="bottom" constant="38" id="gyY-TS-T2w"/>
-                            <constraint firstItem="2Ce-xW-gGz" firstAttribute="leading" secondItem="VKU-r3-jy1" secondAttribute="trailing" constant="40" id="ukX-xK-6Yy"/>
                         </constraints>
                         <connections>
-                            <outletCollection property="gestureRecognizers" destination="97K-B2-bPT" appends="YES" id="tYr-ca-edR"/>
                         </connections>
                     </view>
                     <tabBarItem key="tabBarItem" title="Alarm" image="TabBarAlarm.png" selectedImage="TabBarAlarm.png" id="Bg5-PR-78i"/>
                     <connections>
-                        <outlet property="alarmSwitch" destination="2Ce-xW-gGz" id="RaP-6H-1Y8"/>
-                        <outlet property="leftBorderLayoutConstraint" destination="0z2-sj-Wr0" id="B4P-HQ-cUF"/>
-                        <outlet property="rightBorderLayoutConstraint" destination="d8Y-IK-mvF" id="oeM-cu-hMb"/>
-                        <outlet property="speedTextBox" destination="1ci-gj-bTj" id="zRc-4c-yGv"/>
-                        <outlet property="speedUpDown" destination="hz5-CY-zAq" id="qq6-Rk-pUN"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="mNh-YI-ECS" userLabel="First Responder" sceneMemberID="firstResponder"/>
-                <tapGestureRecognizer id="97K-B2-bPT">
-                    <connections>
-                        <action selector="dismissKeyboardWithSender:" destination="Deg-y7-ZWy" id="NUE-zw-PnR"/>
-                    </connections>
-                </tapGestureRecognizer>
             </objects>
             <point key="canvasLocation" x="695" y="926"/>
         </scene>
@@ -94,22 +39,11 @@
             <objects>
                 <viewController id="ddc-qS-Zjv" customClass="SpeedViewController" customModule="Real_Satellite_Speed" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="JrX-0a-SX7"/>
-                        <viewControllerLayoutGuide type="bottom" id="T57-PF-B4h"/>
                     </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="cTi-ap-RJr">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" minimumFontSize="20" translatesAutoresizingMaskIntoConstraints="NO" id="fyA-Lh-4bb">
-                                <rect key="frame" x="36" y="251.5" width="303" height="124"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" secondItem="fyA-Lh-4bb" secondAttribute="height" multiplier="120:49" id="JaN-OY-i1e"/>
-                                </constraints>
-                                <fontDescription key="fontDescription" type="system" weight="black" pointSize="250"/>
-                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
                             <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="lRg-Uo-5YY">
                                 <rect key="frame" x="16" y="28" width="210" height="32"/>
                                 <segments>
@@ -122,60 +56,16 @@
                                     <action selector="unitSegmentControlWithSender:" destination="ddc-qS-Zjv" eventType="valueChanged" id="2YJ-ic-B8b"/>
                                 </connections>
                             </segmentedControl>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Altitude: " textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="A5E-Y1-fdS">
-                                <rect key="frame" x="16" y="71" width="343" height="21"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
-                                <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
                         </subviews>
                         <color key="backgroundColor" red="0.0" green="0.25098040700000002" blue="0.50196081400000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <gestureRecognizers/>
                         <constraints>
-                            <constraint firstItem="A5E-Y1-fdS" firstAttribute="trailing" secondItem="cTi-ap-RJr" secondAttribute="trailingMargin" id="2RQ-gA-C56"/>
-                            <constraint firstItem="A5E-Y1-fdS" firstAttribute="top" secondItem="JrX-0a-SX7" secondAttribute="bottom" constant="15" id="3zd-1Z-yt6">
-                                <variation key="heightClass=regular-widthClass=compact" constant="51"/>
-                            </constraint>
-                            <constraint firstItem="A5E-Y1-fdS" firstAttribute="trailing" secondItem="cTi-ap-RJr" secondAttribute="trailingMargin" id="8Vv-h2-mU2"/>
-                            <constraint firstItem="lRg-Uo-5YY" firstAttribute="top" secondItem="JrX-0a-SX7" secondAttribute="bottom" constant="8" id="HuL-yS-u3i"/>
-                            <constraint firstAttribute="trailingMargin" secondItem="A5E-Y1-fdS" secondAttribute="trailing" constant="20" id="KkM-TG-JFu"/>
-                            <constraint firstItem="fyA-Lh-4bb" firstAttribute="leading" secondItem="cTi-ap-RJr" secondAttribute="leadingMargin" constant="20" id="PsN-lZ-FGc"/>
-                            <constraint firstItem="fyA-Lh-4bb" firstAttribute="centerY" secondItem="cTi-ap-RJr" secondAttribute="centerY" constant="-20" id="o95-Ar-MuI">
-                                <variation key="heightClass=compact" constant="-30"/>
-                                <variation key="heightClass=regular-widthClass=compact" constant="-20"/>
-                            </constraint>
                             <constraint firstItem="lRg-Uo-5YY" firstAttribute="leading" secondItem="cTi-ap-RJr" secondAttribute="leadingMargin" id="pV9-WK-VMh"/>
-                            <constraint firstItem="A5E-Y1-fdS" firstAttribute="leading" secondItem="cTi-ap-RJr" secondAttribute="leadingMargin" id="tYz-mz-oNe"/>
-                            <constraint firstAttribute="trailingMargin" secondItem="fyA-Lh-4bb" secondAttribute="trailing" constant="20" id="zhT-Wt-uIW"/>
                         </constraints>
-                        <variation key="default">
-                            <mask key="constraints">
-                                <exclude reference="KkM-TG-JFu"/>
-                                <exclude reference="8Vv-h2-mU2"/>
-                                <exclude reference="tYz-mz-oNe"/>
-                            </mask>
-                        </variation>
-                        <variation key="heightClass=compact">
-                            <mask key="constraints">
-                                <include reference="8Vv-h2-mU2"/>
-                            </mask>
-                        </variation>
-                        <variation key="heightClass=regular-widthClass=compact">
-                            <mask key="constraints">
-                                <include reference="tYz-mz-oNe"/>
-                            </mask>
-                        </variation>
-                        <variation key="heightClass=regular-widthClass=regular">
-                            <mask key="constraints">
-                                <include reference="KkM-TG-JFu"/>
-                            </mask>
-                        </variation>
                     </view>
                     <tabBarItem key="tabBarItem" title="Speed" image="TabBarSpeed.png" selectedImage="TabBarSpeed.png" id="Bo8-JH-xxE"/>
                     <connections>
-                        <outlet property="altitudeLabel" destination="A5E-Y1-fdS" id="nfc-xr-Ex4"/>
                         <outlet property="leftMarginSelectorConstraint" destination="pV9-WK-VMh" id="pZG-ZJ-mHk"/>
-                        <outlet property="speedLabel" destination="fyA-Lh-4bb" id="Giu-ce-HWn"/>
                         <outlet property="unitsSegmentedControl" destination="lRg-Uo-5YY" id="6Gr-JT-duQ"/>
                     </connections>
                 </viewController>
@@ -208,8 +98,6 @@
             <objects>
                 <viewController id="abt-VC-001" customClass="AboutViewController" customModule="Real_Satellite_Speed" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
-                        <viewControllerLayoutGuide type="top" id="Nrh-yz-Fsk"/>
-                        <viewControllerLayoutGuide type="bottom" id="18P-BP-bNy"/>
                     </layoutGuides>
                     <view key="view" contentMode="scaleToFill" id="abt-VW-001">
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
