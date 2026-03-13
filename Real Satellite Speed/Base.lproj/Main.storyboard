@@ -1,11 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="14490.70" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="MJc-TM-kOV">
-    <device id="retina4_7" orientation="portrait">
-        <adaptation id="fullscreen"/>
-    </device>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="MJc-TM-kOV">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14490.49"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
@@ -22,7 +21,7 @@
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
                             <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" translatesAutoresizingMaskIntoConstraints="NO" id="2Ce-xW-gGz">
-                                <rect key="frame" x="157" y="45" width="51" height="31"/>
+                                <rect key="frame" x="157" y="46.5" width="63" height="28"/>
                                 <connections>
                                     <action selector="alarmSwitchValueChangedWithSender:" destination="Deg-y7-ZWy" eventType="valueChanged" id="0NF-lW-Phk"/>
                                 </connections>
@@ -34,60 +33,34 @@
                                 <nil key="highlightedColor"/>
                             </label>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Max Real Speed" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="aXZ-EC-Epd">
-                                <rect key="frame" x="16" y="109" width="123" height="21"/>
+                                <rect key="frame" x="16" y="109" width="122" height="21"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                 <nil key="highlightedColor"/>
                             </label>
                             <stepper opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="1" minimumValue="1" maximumValue="220" translatesAutoresizingMaskIntoConstraints="NO" id="hz5-CY-zAq">
-                                <rect key="frame" x="265" y="105" width="94" height="29"/>
+                                <rect key="frame" x="265" y="103.5" width="94" height="32"/>
                                 <connections>
                                     <action selector="stepperValueChangedWithSender:" destination="Deg-y7-ZWy" eventType="valueChanged" id="1ap-fc-YG7"/>
                                 </connections>
                             </stepper>
                             <textField opaque="NO" clipsSubviews="YES" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="center" text="125" borderStyle="roundedRect" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="1ci-gj-bTj">
-                                <rect key="frame" x="205" y="104.5" width="50" height="30"/>
+                                <rect key="frame" x="205" y="102.5" width="50" height="34"/>
                                 <constraints>
                                     <constraint firstAttribute="width" constant="50" id="yQw-ZZ-Eu3"/>
                                 </constraints>
                                 <fontDescription key="fontDescription" type="system" pointSize="17"/>
                                 <textInputTraits key="textInputTraits" keyboardType="numberPad" enablesReturnKeyAutomatically="YES"/>
                             </textField>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zHW-9t-ow5" customClass="GADBannerView">
-                                <rect key="frame" x="27.5" y="568" width="320" height="50"/>
-                                <color key="backgroundColor" red="0.93725490199999995" green="0.93725490199999995" blue="0.95686274510000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <constraints>
-                                    <constraint firstAttribute="width" constant="320" id="8GE-II-wVH"/>
-                                    <constraint firstAttribute="height" constant="50" id="OKl-D2-Xfp"/>
-                                </constraints>
-                            </view>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Font: Fontmaker" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nom-Vp-8Tp">
-                                <rect key="frame" x="0.0" y="608" width="65" height="10"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="8"/>
-                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
-                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Icons:  http://icons8.com" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Jfm-ef-A0s">
-                                <rect key="frame" x="0.0" y="590" width="99" height="10"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="8"/>
-                                <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <nil key="highlightedColor"/>
-                            </label>
                         </subviews>
                         <color key="backgroundColor" red="0.0" green="0.25098040700000002" blue="0.50196081400000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <gestureRecognizers/>
                         <constraints>
-                            <constraint firstItem="nom-Vp-8Tp" firstAttribute="top" secondItem="Jfm-ef-A0s" secondAttribute="bottom" constant="8" id="0Ak-cG-XJW"/>
                             <constraint firstItem="VKU-r3-jy1" firstAttribute="leading" secondItem="Cy6-6h-qw8" secondAttribute="leadingMargin" id="0z2-sj-Wr0"/>
                             <constraint firstItem="hz5-CY-zAq" firstAttribute="centerY" secondItem="aXZ-EC-Epd" secondAttribute="centerY" id="64y-kB-imv"/>
-                            <constraint firstItem="zHW-9t-ow5" firstAttribute="centerX" secondItem="Cy6-6h-qw8" secondAttribute="centerX" id="Mo3-wZ-Xaf"/>
                             <constraint firstItem="1ci-gj-bTj" firstAttribute="centerY" secondItem="aXZ-EC-Epd" secondAttribute="centerY" id="PKH-e2-9sy"/>
                             <constraint firstItem="hz5-CY-zAq" firstAttribute="leading" secondItem="1ci-gj-bTj" secondAttribute="trailing" constant="10" id="QfZ-wQ-7mK"/>
-                            <constraint firstItem="RCX-oE-0rs" firstAttribute="top" secondItem="nom-Vp-8Tp" secondAttribute="bottom" id="XJ2-uH-yfc"/>
                             <constraint firstItem="VKU-r3-jy1" firstAttribute="top" secondItem="NGH-8P-wYY" secondAttribute="bottom" constant="30" id="YhJ-8Q-eua"/>
-                            <constraint firstItem="RCX-oE-0rs" firstAttribute="top" secondItem="zHW-9t-ow5" secondAttribute="bottom" id="aNy-Lk-ct3"/>
-                            <constraint firstItem="Jfm-ef-A0s" firstAttribute="leading" secondItem="Cy6-6h-qw8" secondAttribute="leading" id="bmr-7J-ayH"/>
-                            <constraint firstItem="nom-Vp-8Tp" firstAttribute="leading" secondItem="Cy6-6h-qw8" secondAttribute="leading" id="c5e-eJ-TTm"/>
                             <constraint firstItem="hz5-CY-zAq" firstAttribute="trailing" secondItem="Cy6-6h-qw8" secondAttribute="trailingMargin" id="d8Y-IK-mvF"/>
                             <constraint firstItem="aXZ-EC-Epd" firstAttribute="leading" secondItem="Cy6-6h-qw8" secondAttribute="leadingMargin" id="fHJ-ca-6nA"/>
                             <constraint firstItem="2Ce-xW-gGz" firstAttribute="centerY" secondItem="VKU-r3-jy1" secondAttribute="centerY" id="gH9-DC-Z5d"/>
@@ -100,7 +73,6 @@
                     </view>
                     <tabBarItem key="tabBarItem" title="Alarm" image="TabBarAlarm.png" selectedImage="TabBarAlarm.png" id="Bg5-PR-78i"/>
                     <connections>
-                        <outlet property="GoogleBannerView" destination="zHW-9t-ow5" id="UEb-QV-SRr"/>
                         <outlet property="alarmSwitch" destination="2Ce-xW-gGz" id="RaP-6H-1Y8"/>
                         <outlet property="leftBorderLayoutConstraint" destination="0z2-sj-Wr0" id="B4P-HQ-cUF"/>
                         <outlet property="rightBorderLayoutConstraint" destination="d8Y-IK-mvF" id="oeM-cu-hMb"/>
@@ -138,16 +110,8 @@
                                 <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                 <nil key="highlightedColor"/>
                             </label>
-                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qBO-1p-eWB" customClass="GADBannerView">
-                                <rect key="frame" x="27.5" y="568" width="320" height="50"/>
-                                <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
-                                <constraints>
-                                    <constraint firstAttribute="height" constant="50" id="6oF-3a-IWT"/>
-                                    <constraint firstAttribute="width" constant="320" id="XbE-o9-z16"/>
-                                </constraints>
-                            </view>
                             <segmentedControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="left" contentVerticalAlignment="top" segmentControlStyle="plain" selectedSegmentIndex="0" translatesAutoresizingMaskIntoConstraints="NO" id="lRg-Uo-5YY">
-                                <rect key="frame" x="16" y="28" width="197" height="29"/>
+                                <rect key="frame" x="16" y="28" width="210" height="32"/>
                                 <segments>
                                     <segment title="Km / h"/>
                                     <segment title="Miles / h"/>
@@ -174,10 +138,8 @@
                             </constraint>
                             <constraint firstItem="A5E-Y1-fdS" firstAttribute="trailing" secondItem="cTi-ap-RJr" secondAttribute="trailingMargin" id="8Vv-h2-mU2"/>
                             <constraint firstItem="lRg-Uo-5YY" firstAttribute="top" secondItem="JrX-0a-SX7" secondAttribute="bottom" constant="8" id="HuL-yS-u3i"/>
-                            <constraint firstItem="qBO-1p-eWB" firstAttribute="centerX" secondItem="cTi-ap-RJr" secondAttribute="centerX" id="KWZ-O3-8JF"/>
                             <constraint firstAttribute="trailingMargin" secondItem="A5E-Y1-fdS" secondAttribute="trailing" constant="20" id="KkM-TG-JFu"/>
                             <constraint firstItem="fyA-Lh-4bb" firstAttribute="leading" secondItem="cTi-ap-RJr" secondAttribute="leadingMargin" constant="20" id="PsN-lZ-FGc"/>
-                            <constraint firstItem="T57-PF-B4h" firstAttribute="top" secondItem="qBO-1p-eWB" secondAttribute="bottom" id="gvx-VM-TKU"/>
                             <constraint firstItem="fyA-Lh-4bb" firstAttribute="centerY" secondItem="cTi-ap-RJr" secondAttribute="centerY" constant="-20" id="o95-Ar-MuI">
                                 <variation key="heightClass=compact" constant="-30"/>
                                 <variation key="heightClass=regular-widthClass=compact" constant="-20"/>
@@ -188,8 +150,8 @@
                         </constraints>
                         <variation key="default">
                             <mask key="constraints">
-                                <exclude reference="8Vv-h2-mU2"/>
                                 <exclude reference="KkM-TG-JFu"/>
+                                <exclude reference="8Vv-h2-mU2"/>
                                 <exclude reference="tYz-mz-oNe"/>
                             </mask>
                         </variation>
@@ -211,7 +173,6 @@
                     </view>
                     <tabBarItem key="tabBarItem" title="Speed" image="TabBarSpeed.png" selectedImage="TabBarSpeed.png" id="Bo8-JH-xxE"/>
                     <connections>
-                        <outlet property="GoogleBannerView" destination="qBO-1p-eWB" id="Au7-Tw-n63"/>
                         <outlet property="altitudeLabel" destination="A5E-Y1-fdS" id="nfc-xr-Ex4"/>
                         <outlet property="leftMarginSelectorConstraint" destination="pV9-WK-VMh" id="pZG-ZJ-mHk"/>
                         <outlet property="speedLabel" destination="fyA-Lh-4bb" id="Giu-ce-HWn"/>
@@ -235,15 +196,38 @@
                     <connections>
                         <segue destination="ddc-qS-Zjv" kind="relationship" relationship="viewControllers" id="d2N-xT-Dvu"/>
                         <segue destination="Deg-y7-ZWy" kind="relationship" relationship="viewControllers" id="61J-JV-mvX"/>
+                        <segue destination="abt-VC-001" kind="relationship" relationship="viewControllers" id="abt-SG-001"/>
                     </connections>
                 </tabBarController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="TRv-Sc-9oM" userLabel="First Responder" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="-125" y="596"/>
         </scene>
+        <!--About-->
+        <scene sceneID="abt-SC-ene1">
+            <objects>
+                <viewController id="abt-VC-001" customClass="AboutViewController" customModule="Real_Satellite_Speed" customModuleProvider="target" sceneMemberID="viewController">
+                    <layoutGuides>
+                        <viewControllerLayoutGuide type="top" id="Nrh-yz-Fsk"/>
+                        <viewControllerLayoutGuide type="bottom" id="18P-BP-bNy"/>
+                    </layoutGuides>
+                    <view key="view" contentMode="scaleToFill" id="abt-VW-001">
+                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    </view>
+                    <tabBarItem key="tabBarItem" title="About" systemItem="more" id="abt-TB-001"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="abt-FR-001" userLabel="First Responder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="695" y="1600"/>
+        </scene>
     </scenes>
     <resources>
         <image name="TabBarAlarm.png" width="25" height="25"/>
         <image name="TabBarSpeed.png" width="25" height="25"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
     </resources>
 </document>
