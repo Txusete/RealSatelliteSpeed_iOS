@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Real Satellite Speed - iOS app to measure your real speed using GPS satellite data">
+    <title>Real Satellite Speed</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #e0e8f0;
+            background: linear-gradient(160deg, #0a1738 0%, #002e61 50%, #030a19 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 620px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 28px;
+            padding: 48px 40px;
+            box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        h1 {
+            color: #ffffff;
+            margin-bottom: 8px;
+            font-size: 2.2em;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: rgba(255, 255, 255, 0.55);
+            margin-bottom: 28px;
+            font-size: 1.1em;
+            font-weight: 300;
+        }
+
+        .speed-display {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 999px;
+            display: inline-block;
+            padding: 16px 40px;
+            margin-bottom: 32px;
+        }
+
+        .speed-display .number {
+            font-size: 3.5em;
+            font-weight: 100;
+            color: #ffffff;
+            font-variant-numeric: tabular-nums;
+            letter-spacing: -2px;
+            line-height: 1;
+        }
+
+        .speed-display .unit {
+            font-size: 0.9em;
+            color: rgba(255, 255, 255, 0.5);
+            font-weight: 300;
+            margin-top: 4px;
+        }
+
+        .description {
+            margin-bottom: 28px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+            font-size: 0.97em;
+        }
+
+        .features {
+            text-align: left;
+            margin: 28px 0;
+            padding: 24px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+        }
+
+        .features h3 {
+            color: #ffffff;
+            margin-bottom: 14px;
+            font-size: 1em;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.8;
+        }
+
+        .features ul {
+            list-style: none;
+        }
+
+        .features li {
+            padding: 7px 0;
+            padding-left: 26px;
+            position: relative;
+            color: rgba(255, 255, 255, 0.75);
+            font-size: 0.95em;
+        }
+
+        .features li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #3399ff;
+            font-weight: bold;
+        }
+
+        .cards {
+            display: flex;
+            gap: 12px;
+            margin: 24px 0;
+        }
+
+        .card {
+            flex: 1;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 14px;
+            padding: 16px 12px;
+            font-size: 0.85em;
+        }
+
+        .card .card-icon {
+            font-size: 1.6em;
+            margin-bottom: 6px;
+        }
+
+        .card .card-title {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.8em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 2px;
+        }
+
+        .card .card-value {
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .app-store-badge {
+            display: inline-block;
+            margin-top: 8px;
+            transition: opacity 0.2s;
+        }
+
+        .app-store-badge:hover {
+            opacity: 0.85;
+        }
+
+        .app-store-badge img {
+            height: 56px;
+            filter: brightness(1.1);
+        }
+
+        .divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            margin: 28px 0;
+        }
+
+        .links {
+            margin-top: 16px;
+        }
+
+        .links a {
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 0.9em;
+            transition: color 0.2s;
+        }
+
+        .links a:hover {
+            color: #ffffff;
+        }
+
+        .footer {
+            margin-top: 24px;
+            color: rgba(255, 255, 255, 0.3);
+            font-size: 0.82em;
+            line-height: 2;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 32px 24px;
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+            .speed-display .number {
+                font-size: 2.8em;
+            }
+            .cards {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="icon">🛰️</span>
+        <h1>Real Satellite Speed</h1>
+        <p class="subtitle">Your true speed, straight from GPS satellites</p>
+
+        <div class="speed-display">
+            <div class="number">128.4</div>
+            <div class="unit">km/h</div>
+        </div>
+
+        <p class="description">
+            Real Satellite Speed uses GPS satellite data to measure your exact speed in real time —
+            no estimates, no guesswork. Whether you're driving, cycling, or flying, get the most
+            accurate speed reading directly from your iPhone or iPad.
+        </p>
+
+        <div class="features">
+            <h3>Features</h3>
+            <ul>
+                <li>Real-time GPS speed — km/h, mph or m/s</li>
+                <li>Altitude tracking</li>
+                <li>Session maximum speed</li>
+                <li>Customisable speed alarm</li>
+                <li>Clean, modern dark interface</li>
+                <li>Works on iPhone and iPad</li>
+            </ul>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <div class="card-icon">🏔️</div>
+                <div class="card-title">Altitude</div>
+                <div class="card-value">GPS accurate</div>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔔</div>
+                <div class="card-title">Speed Alarm</div>
+                <div class="card-value">Configurable</div>
+            </div>
+            <div class="card">
+                <div class="card-icon">📐</div>
+                <div class="card-title">Units</div>
+                <div class="card-value">km/h · mph · m/s</div>
+            </div>
+        </div>
+
+        <a href="https://apps.apple.com/app/id1126315484" class="app-store-badge" target="_blank" rel="noopener">
+            <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83&releaseDate=1280628000" alt="Download on the App Store">
+        </a>
+
+        <div class="divider"></div>
+
+        <div class="links">
+            <a href="mailto:support@nenwapicorp.com">Support</a>
+            <a href="privacy.html">Privacy Policy</a>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 Nena Wapi Corp. All rights reserved.</p>
+            <p>Made with ❤️ for speed enthusiasts</p>
+        </div>
+    </div>
+</body>
+</html>

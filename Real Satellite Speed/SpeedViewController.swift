@@ -182,7 +182,8 @@ class SpeedViewController: UIViewController {
         }
 
         speedLabel.text = "0.0"
-        startLocationUpdates()
+        // No cridem startLocationUpdates() aquí — el delegate ho gestiona
+        // a locationManagerDidChangeAuthorization un cop l'usuari respon el diàleg
 
         if Config.sharedInstance.productionMode {
             loadGoogleAdBanner()
@@ -205,10 +206,20 @@ class SpeedViewController: UIViewController {
 
     override func viewDidAppear(_ animated: Bool) {
         super.viewDidAppear(animated)
+
         UIView.animate(withDuration: 0.8, delay: 0, options: .curveEaseOut) {
             self.leftMarginSelectorConstraint.constant -= abs(self.leftMarginSelectorConstraint.constant)
             self.view.layoutIfNeeded()
         }
+
+        // Si el permís de localització ja estava determinat (accept/deny prèviament),
+        // iniciem el consentiment directament. Si no, esperem a locationManagerDidChangeAuthorization.
+        let authStatus = locationManager.authorizationStatus
+        if authStatus != .notDetermined {
+            ConsentManager.shared.requestConsentAndStartAdsOnce(from: self)
+        }
+        // Si és .notDetermined, el diàleg de localització apareixerà i
+        // locationManagerDidChangeAuthorization cridarà requestConsentAndStartAdsOnce
     }
 
     override func viewWillDisappear(_ animated: Bool) {
@@ -344,6 +355,24 @@ class SpeedViewController: UIViewController {
 // MARK: - CLLocationManagerDelegate
 
 extension SpeedViewController: CLLocationManagerDelegate {
+
+    func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+        // S'executa quan l'usuari respon el diàleg de localització, o en l'arrencada
+        // si el permís ja estava determinat.
+        let status = manager.authorizationStatus
+        guard status != .notDetermined else { return }
+
+        // Arranquem la localització si tenim permís
+        if status == .authorizedAlways || status == .authorizedWhenInUse {
+            locationManager.startUpdatingLocation()
+        }
+
+        // Iniciem el consentiment UMP+ATT només si la vista ja és visible (viewDidAppear executat).
+        // Si no, viewDidAppear ho farà. Això garanteix que el diàleg de localització
+        // ha desaparegut COMPLETAMENT abans de mostrar UMP/ATT.
+        guard isViewLoaded && view.window != nil else { return }
+        ConsentManager.shared.requestConsentAndStartAdsOnce(from: self)
+    }
 
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
         guard let location = locations.last else { return }
